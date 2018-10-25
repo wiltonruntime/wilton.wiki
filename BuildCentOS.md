@@ -1,7 +1,7 @@
 Outline
 -------
 
- - [CentOS 7](https://github.com/wilton-iot/wilton/wiki/BuildCentOS##centos-7)
+ - [CentOS 7](https://github.com/wilton-iot/wilton/wiki/BuildCentOS#centos-7)
 
 CentOS 7
 --------
