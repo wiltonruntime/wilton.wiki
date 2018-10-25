@@ -1,9 +1,3 @@
-Get sources and build tools:
-
-    git clone https://github.com/wilton-iot/wilton.git
-    cd wilton
-    git submodule update --init
-
 Install dependencies:
 
  - [Visual Studio 2013 Update 5 Express for Windows Desktop](https://www.visualstudio.com/en-us/news/releasenotes/vs2013-update5-vs)
