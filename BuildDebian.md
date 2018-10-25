@@ -1,9 +1,10 @@
 Outline
 -------
 
- - [x86_64](https://github.com/wilton-iot/wilton/wiki/BuildWindows#debian-9-stretch-x86_64)
- - [ARM-32](https://github.com/wilton-iot/wilton/wiki/BuildWindows#debian-9-stretch-arm-32)
- - [ARM-64](https://github.com/wilton-iot/wilton/wiki/BuildWindows#debian-9-stretch-arm-64)
+ - [Stretch x86_64](https://github.com/wilton-iot/wilton/wiki/BuildWindows#debian-9-stretch-x86_64)
+ - [Stretch ARM-32](https://github.com/wilton-iot/wilton/wiki/BuildWindows#debian-9-stretch-arm-32)
+ - [Stretch ARM-64](https://github.com/wilton-iot/wilton/wiki/BuildWindows#debian-9-stretch-arm-64)
+ - [Wheezy x86_64](https://github.com/wilton-iot/wilton/wiki/BuildDebian#debian-7-wheezy-x86_64)
 
 Debian 9 Stretch x86_64
 -----------------------
@@ -56,4 +57,29 @@ Build:
     mkdir build
     cd build
     cmake .. -DSTATICLIB_TOOLCHAIN=linux_aarch64_gcc -DWILTON_BUILD_FLAVOUR=stretch
+    make dist
+
+Debian 7 Wheezy x86_64
+----------------------
+
+Install dependencies:
+
+    sudo apt-get install build-essential pkg-config zip zlib1g-dev libjansson-dev liblog4cplus-dev libssl-dev libcurl4-openssl-dev libpopt-dev libsqlite3-dev libpq-dev libpng12-dev libusb-1.0-0-dev libudev-dev libglib2.0-dev libjavascriptcoregtk-3.0-dev libgtk-3-dev libwebkitgtk-3.0-dev
+
+Get and setup [Java 8](https://github.com/ojdkbuild/contrib_jdk8u-ci/releases):
+
+    export JAVA_HOME=path/to/jdk
+    export PATH=$PATH:$JAVA_HOME/bin
+
+Get and setup CMake:
+
+    git clone https://github.com/wilton-iot/tools_linux_cmake.git cmake
+    export PATH=$PATH:path/to/cmake/bin
+
+Build:
+
+    cd wilton
+    mkdir build
+    cd build
+    cmake .. -DWILTON_BUILD_FLAVOUR=wheezy
     make dist
