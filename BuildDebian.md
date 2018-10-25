@@ -28,9 +28,9 @@ To cross-compile for ARMv7 (armhf) on Debian Stretch `x86_64`:
 
 Install dependencies:
 
-    dpkg --add-architecture armhf
-    apt-get update
-    apt-get install zip openjdk-8-jdk-headless g++-arm-linux-gnueabihf zlib1g-dev:armhf libjansson-dev:armhf liblog4cplus-dev:armhf libssl-dev:armhf libcurl4-openssl-dev:armhf libasio-dev libpopt-dev:armhf libsqlite3-dev:armhf libpq-dev:armhf libsoci-dev:armhf libpng-dev:armhf libusb-1.0-0-dev:armhf libudev-dev:armhf libglib2.0-dev:armhf libjavascriptcoregtk-4.0-dev:armhf libgtk-3-dev:armhf libwebkit2gtk-4.0-dev:armhf
+    sudo dpkg --add-architecture armhf
+    sudo apt-get update
+    sudo apt-get install zip openjdk-8-jdk-headless g++-arm-linux-gnueabihf zlib1g-dev:armhf libjansson-dev:armhf liblog4cplus-dev:armhf libssl-dev:armhf libcurl4-openssl-dev:armhf libasio-dev libpopt-dev:armhf libsqlite3-dev:armhf libpq-dev:armhf libsoci-dev:armhf libpng-dev:armhf libusb-1.0-0-dev:armhf libudev-dev:armhf libglib2.0-dev:armhf libjavascriptcoregtk-4.0-dev:armhf libgtk-3-dev:armhf libwebkit2gtk-4.0-dev:armhf
 
 Build:
 
@@ -47,9 +47,9 @@ To cross-compile for ARMv8 (aarch64) on Debian Stretch `x86_64`:
 
 Install dependencies:
 
-    dpkg --add-architecture arm64
-    apt-get update
-    apt-get install cmake zip openjdk-8-jdk-headless g++-aarch64-linux-gnu zlib1g-dev:arm64 libjansson-dev:arm64 liblog4cplus-dev:arm64 libssl-dev:arm64 libcurl4-openssl-dev:arm64 libasio-dev libpopt-dev:arm64 libsqlite3-dev:arm64 libpq-dev:arm64 libsoci-dev:arm64 libpng-dev:arm64 libusb-1.0-0-dev:arm64 libudev-dev:arm64 libglib2.0-dev:arm64 libjavascriptcoregtk-4.0-dev:arm64 libgtk-3-dev:arm64 libwebkit2gtk-4.0-dev:arm64
+    sudo dpkg --add-architecture arm64
+    sudo apt-get update
+    sudo apt-get install cmake zip openjdk-8-jdk-headless g++-aarch64-linux-gnu zlib1g-dev:arm64 libjansson-dev:arm64 liblog4cplus-dev:arm64 libssl-dev:arm64 libcurl4-openssl-dev:arm64 libasio-dev libpopt-dev:arm64 libsqlite3-dev:arm64 libpq-dev:arm64 libsoci-dev:arm64 libpng-dev:arm64 libusb-1.0-0-dev:arm64 libudev-dev:arm64 libglib2.0-dev:arm64 libjavascriptcoregtk-4.0-dev:arm64 libgtk-3-dev:arm64 libwebkit2gtk-4.0-dev:arm64
 
 Build:
 
