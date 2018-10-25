@@ -1,0 +1,59 @@
+Outline
+-------
+
+ - [build for x86_64](https://github.com/wilton-iot/wilton/wiki/BuildWindows#debian-9-stretch-x86_64)
+ - [build for ARM-32](https://github.com/wilton-iot/wilton/wiki/BuildWindows#debian-9-stretch-arm-32)
+ - [build for ARM-64](https://github.com/wilton-iot/wilton/wiki/BuildWindows#debian-9-stretch-arm-64)
+
+Debian 9 Stretch x86_64
+-----------------------
+
+Install dependencies:
+
+    sudo apt-get install build-essential cmake pkg-config zip openjdk-8-jdk-headless zlib1g-dev libjansson-dev liblog4cplus-dev libssl-dev libcurl4-openssl-dev libasio-dev libpopt-dev libsqlite3-dev libpq-dev libsoci-dev libpng-dev libusb-1.0-0-dev libudev-dev libglib2.0-dev libjavascriptcoregtk-4.0-dev libgtk-3-dev libwebkit2gtk-4.0-dev
+
+Build:
+
+    cd wilton
+    mkdir build
+    cd build
+    cmake .. -DWILTON_BUILD_FLAVOUR=stretch
+    make dist
+
+Debian 9 Stretch ARM-32
+-----------------------
+
+To cross-compile for ARMv7 (armhf) on Debian Stretch `x86_64`:
+
+Install dependencies:
+
+    dpkg --add-architecture armhf
+    apt-get update
+    apt-get install zip openjdk-8-jdk-headless g++-arm-linux-gnueabihf zlib1g-dev:armhf libjansson-dev:armhf liblog4cplus-dev:armhf libssl-dev:armhf libcurl4-openssl-dev:armhf libasio-dev libpopt-dev:armhf libsqlite3-dev:armhf libpq-dev:armhf libsoci-dev:armhf libpng-dev:armhf libusb-1.0-0-dev:armhf libudev-dev:armhf libglib2.0-dev:armhf libjavascriptcoregtk-4.0-dev:armhf libgtk-3-dev:armhf libwebkit2gtk-4.0-dev:armhf
+
+Build:
+
+    cd wilton
+    mkdir build
+    cd build
+    cmake .. -DSTATICLIB_TOOLCHAIN=linux_armhf_gcc -DWILTON_BUILD_FLAVOUR=stretch
+    make dist
+
+Debian 9 Stretch ARM-64
+-----------------------
+
+To cross-compile for ARMv8 (aarch64) on Debian Stretch `x86_64`:
+
+Install dependencies:
+
+    dpkg --add-architecture arm64
+    apt-get update
+    apt-get install cmake zip openjdk-8-jdk-headless g++-aarch64-linux-gnu zlib1g-dev:arm64 libjansson-dev:arm64 liblog4cplus-dev:arm64 libssl-dev:arm64 libcurl4-openssl-dev:arm64 libasio-dev libpopt-dev:arm64 libsqlite3-dev:arm64 libpq-dev:arm64 libsoci-dev:arm64 libpng-dev:arm64 libusb-1.0-0-dev:arm64 libudev-dev:arm64 libglib2.0-dev:arm64 libjavascriptcoregtk-4.0-dev:arm64 libgtk-3-dev:arm64 libwebkit2gtk-4.0-dev:arm64
+
+Build:
+
+    cd wilton
+    mkdir build
+    cd build
+    cmake .. -DSTATICLIB_TOOLCHAIN=linux_aarch64_gcc -DWILTON_BUILD_FLAVOUR=stretch
+    make dist
