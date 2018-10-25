@@ -1,11 +1,5 @@
 On Linux `x86_64`:
 
-Get sources and build tools:
-
-    git clone https://github.com/wilton-iot/wilton.git
-    cd wilton
-    git submodule update --init
-
 Get and setup [Java 8](https://github.com/ojdkbuild/contrib_jdk8u-ci/releases):
 
     export JAVA_HOME=path/to/jdk
