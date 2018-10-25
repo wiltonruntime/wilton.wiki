@@ -1,8 +1,4 @@
-Get sources and build tools:
-
-    git clone https://github.com/wilton-iot/wilton.git
-    cd wilton
-    git submodule update --init
+On Fedora 27+:
 
 Install dependencies:
 
