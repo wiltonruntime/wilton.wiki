@@ -1,1 +1,1 @@
-Welcome to the wilton wiki!
+Welcome to the Wilton wiki! Please see the list of the available wiki pages on the right:
