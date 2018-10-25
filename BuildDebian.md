@@ -1,9 +1,9 @@
 Outline
 -------
 
- - [build for x86_64](https://github.com/wilton-iot/wilton/wiki/BuildWindows#debian-9-stretch-x86_64)
- - [build for ARM-32](https://github.com/wilton-iot/wilton/wiki/BuildWindows#debian-9-stretch-arm-32)
- - [build for ARM-64](https://github.com/wilton-iot/wilton/wiki/BuildWindows#debian-9-stretch-arm-64)
+ - [x86_64](https://github.com/wilton-iot/wilton/wiki/BuildWindows#debian-9-stretch-x86_64)
+ - [ARM-32](https://github.com/wilton-iot/wilton/wiki/BuildWindows#debian-9-stretch-arm-32)
+ - [ARM-64](https://github.com/wilton-iot/wilton/wiki/BuildWindows#debian-9-stretch-arm-64)
 
 Debian 9 Stretch x86_64
 -----------------------
