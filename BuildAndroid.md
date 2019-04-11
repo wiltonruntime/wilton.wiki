@@ -3,7 +3,6 @@ On Linux `x86_64`:
 Get and setup [Java 8](https://github.com/ojdkbuild/contrib_jdk8u-ci/releases):
 
     export JAVA_HOME=path/to/jdk
-    export PATH=$PATH:$JAVA_HOME/bin
 
 Get and setup Android tools:
 
