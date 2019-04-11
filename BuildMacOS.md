@@ -4,10 +4,9 @@ Install build tools and dependencies:
 
     brew install cmake pkg-config
 
-Setup environment:
+Install Java 8 and setup `JAVA_HOME`:
 
-    export JAVA_HOME=path/to/jdk
-    export PATH=$PATH:$JAVA_HOME/bin
+    export JAVA_HOME=$(/usr/libexec/java_home)
 
 Build:
 
