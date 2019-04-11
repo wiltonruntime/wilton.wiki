@@ -4,7 +4,7 @@ Install dependencies:
 ([direct ISO link](https://go.microsoft.com/fwlink/?LinkId=532499&type=ISO))
  - [Windows Driver Kit Version 7.1.0](https://www.microsoft.com/en-us/download/details.aspx?id=11800)
  - [CMake](https://cmake.org/download/)
- - [OpenJDK 8](https://github.com/ojdkbuild/ojdkbuild#downloads-for-windows-x86_64).
+ - [OpenJDK 8](https://github.com/ojdkbuild/ojdkbuild#downloads-for-windows-x86_64) (enable `JAVA_HOME` in installer or set it manually)
 
 Prepare environment:
 
