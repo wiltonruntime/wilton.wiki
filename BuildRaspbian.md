@@ -12,7 +12,7 @@ On Ubuntu 14.04 (should work on other x86_64 Linux distros in similar way):
 Install dependencies:
 
     sudo apt-get update
-    sudo apt-get install build-essential pkg-config zip cmake
+    sudo apt-get install make cmake pkg-config zip
 
 Get cross-toolchain for Raspbian Stretch ARMv6 hard-float:
 
