@@ -1,15 +1,17 @@
 Install dependencies:
 
- - [Visual Studio 2013 Update 5 Express for Windows Desktop](https://www.visualstudio.com/en-us/news/releasenotes/vs2013-update5-vs)
+ - Visual Studio 2013 Update 5 Express for Windows Desktop
 ([direct ISO link](https://go.microsoft.com/fwlink/?LinkId=532499&type=ISO))
- - [Windows Driver Kit Version 7.1.0](https://www.microsoft.com/en-us/download/details.aspx?id=11800)
  - [CMake](https://cmake.org/download/)
- - [OpenJDK 8](https://github.com/ojdkbuild/ojdkbuild#downloads-for-windows-x86_64) (enable `JAVA_HOME` in installer or set it manually)
+
+Get additional build tools:
+
+    git clone https://github.com/wiltonruntime/windows_build_tools.git
 
 Prepare environment:
 
+    path\to\windows_build_tools\env.bat
     cd wilton
-    resources\scripts\windows-tools.bat
     mkdir build
     cd build
     
