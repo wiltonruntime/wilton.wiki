@@ -1,9 +1,9 @@
 Outline
 -------
 
- - [20.04 Focal Fossa](https://github.com/wilton-iot/wilton/wiki/BuildUbuntu#ubuntu-1804-focal-fossa)
- - [18.04 Bionic Beaver](https://github.com/wilton-iot/wilton/wiki/BuildUbuntu#ubuntu-1804-bionic-beaver)
- - [14.04 Trusty Tahr](https://github.com/wilton-iot/wilton/wiki/BuildUbuntu#ubuntu-1404-trusty-tahr)
+ - [20.04 Focal Fossa](https://github.com/wiltonruntime/wilton/wiki/BuildUbuntu#ubuntu-1804-focal-fossa)
+ - [18.04 Bionic Beaver](https://github.com/wiltonruntime/wilton/wiki/BuildUbuntu#ubuntu-1804-bionic-beaver)
+ - [14.04 Trusty Tahr](https://github.com/wiltonruntime/wilton/wiki/BuildUbuntu#ubuntu-1404-trusty-tahr)
 
 Ubuntu 20.04 Focal Fossa
 ------------------------
