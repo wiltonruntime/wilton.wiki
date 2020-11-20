@@ -1,7 +1,7 @@
 Outline
 -------
 
- - [Buster](https://github.com/wiltonruntime/wilton/wiki/BuildDebian#debian-9-stretch-x86_64)
+ - [Buster](https://github.com/wiltonruntime/wilton/wiki/BuildDebian#debian-10-buster)
 
 Debian 10 Buster
 ----------------
