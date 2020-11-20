@@ -1,15 +1,17 @@
-**TODO: outdated, needs refresh**
+On Ubuntu Bionic 18.04 x86_64 (should work on other Linux x86_64 in a similar way):
 
-On Linux `x86_64`:
+Install dependencies:
 
-Get and setup [Java 8](https://github.com/ojdkbuild/contrib_jdk8u-ci/releases):
+    apt install cmake make openjdk-8-jdk-headless pkg-config zip
 
-    export JAVA_HOME=path/to/jdk
-
-Get and setup Android tools:
+Get Android tools and setup environment var:
 
     git clone --recursive https://github.com/wilton-iot/android-tools-ci-repo.git andoid-tools
     export WILTON_ANDROID_TOOLS=path/to/android-tools
+
+Setup Java:
+
+    export JAVA_HOME=$(readlink -f /usr/bin/javac | sed "s:/bin/javac::")
 
 Build:
 
