@@ -1,33 +1,8 @@
 Outline
 -------
 
- - [CentOS 7](https://github.com/wiltonruntime/wilton/wiki/BuildCentOS#centos-7)
  - [CentOS 8](https://github.com/wiltonruntime/wilton/wiki/BuildCentOS#centos-8)
-
-CentOS 7
---------
-
-Enable [EPEL repository](https://fedoraproject.org/wiki/EPEL):
-
-    sudo yum install epel-release
-    sudo yum update
-
-Install tools and dependencies:
-
-    sudo yum install cmake gcc gcc-c++ git java-1.8.0-openjdk-devel make pkgconfig zip asio-devel glib2-devel gtk3-devel jansson-devel libgit2-devel libjpeg-turbo-devel libpng-devel log4cplus-devel openssl-devel popt-devel postgresql-devel soci-devel soci-postgresql-devel soci-sqlite3-devel sqlite-devel systemd-devel systemd-devel webkitgtk4-devel webkitgtk4-jsc-devel zlib-devel
-
-Setup Java:
-
-    export JAVA_HOME=$(readlink -f /usr/bin/javac | sed "s:/bin/javac::")
-
-Build:
-
-    cd wilton
-    mkdir build
-    cd build
-    cmake .. -DWILTON_BUILD_FLAVOUR=el7
-    make dist
-    ./wilton_<version>/bin/wilton -v
+ - [CentOS 7](https://github.com/wiltonruntime/wilton/wiki/BuildCentOS#centos-7)
 
 CentOS 8
 --------
@@ -55,5 +30,30 @@ Build:
     mkdir build
     cd build
     cmake .. -DWILTON_BUILD_FLAVOUR=el8
+    make dist
+    ./wilton_<version>/bin/wilton -v
+
+CentOS 7
+--------
+
+Enable [EPEL repository](https://fedoraproject.org/wiki/EPEL):
+
+    sudo yum install epel-release
+    sudo yum update
+
+Install tools and dependencies:
+
+    sudo yum install cmake gcc gcc-c++ git java-1.8.0-openjdk-devel make pkgconfig zip asio-devel glib2-devel gtk3-devel jansson-devel libgit2-devel libjpeg-turbo-devel libpng-devel log4cplus-devel openssl-devel popt-devel postgresql-devel soci-devel soci-postgresql-devel soci-sqlite3-devel sqlite-devel systemd-devel systemd-devel webkitgtk4-devel webkitgtk4-jsc-devel zlib-devel
+
+Setup Java:
+
+    export JAVA_HOME=$(readlink -f /usr/bin/javac | sed "s:/bin/javac::")
+
+Build:
+
+    cd wilton
+    mkdir build
+    cd build
+    cmake .. -DWILTON_BUILD_FLAVOUR=el7
     make dist
     ./wilton_<version>/bin/wilton -v
