@@ -14,7 +14,7 @@ Enable [EPEL repository](https://fedoraproject.org/wiki/EPEL):
 
 Install tools and dependencies:
 
-    sudo yum install cmake gcc gcc-c++ git java-1.8.0-openjdk-devel make pkgconfig valgrind zip asio-devel glib2-devel gtk3-devel jansson-devel libgit2-devel libjpeg-turbo-devel libpng-devel log4cplus-devel openssl-devel popt-devel postgresql-devel soci-devel soci-postgresql-devel soci-sqlite3-devel sqlite-devel systemd-devel systemd-devel webkitgtk4-devel webkitgtk4-jsc-devel zlib-devel
+    sudo yum install cmake gcc gcc-c++ git java-1.8.0-openjdk-devel make pkgconfig zip asio-devel glib2-devel gtk3-devel jansson-devel libgit2-devel libjpeg-turbo-devel libpng-devel log4cplus-devel openssl-devel popt-devel postgresql-devel soci-devel soci-postgresql-devel soci-sqlite3-devel sqlite-devel systemd-devel systemd-devel webkitgtk4-devel webkitgtk4-jsc-devel zlib-devel
 
 Setup Java:
 
@@ -42,7 +42,7 @@ Enable [EPEL repository](https://fedoraproject.org/wiki/EPEL), [PowerTools repos
 
 Install tools and dependencies:
 
-    sudo yum install cmake gcc gcc-c++ git java-1.8.0-openjdk-devel make pkgconfig valgrind zip asio-devel curl-devel glib2-devel gtk3-devel jansson-devel libgit2-devel libharu-devel libjpeg-turbo-devel libpng-devel log4cplus-devel openssl-devel popt-devel postgresql-devel soci-devel soci-postgresql-devel soci-sqlite3-devel sqlite-devel systemd-devel systemd-devel webkitgtk4-devel webkitgtk4-jsc-devel zlib-devel
+    sudo yum install cmake gcc gcc-c++ git java-1.8.0-openjdk-devel make pkgconfig zip asio-devel curl-devel glib2-devel gtk3-devel jansson-devel libgit2-devel libharu-devel libjpeg-turbo-devel libpng-devel log4cplus-devel openssl-devel popt-devel postgresql-devel soci-devel soci-postgresql-devel soci-sqlite3-devel sqlite-devel systemd-devel systemd-devel webkitgtk4-devel webkitgtk4-jsc-devel zlib-devel
 
 Setup Java:
 
