@@ -7,39 +7,21 @@ Outline
 Cross-compile on Linux x86_64
 -----------------------------
 
-On Ubuntu 14.04 (should work on other x86_64 Linux distros in similar way):
+On Debian Buster (should work on other x86_64 Linux distros in similar way):
 
 Install dependencies:
 
-    sudo apt-get update
-    sudo apt-get install make cmake pkg-config zip
+    sudo apt install build-essential cmake file git openjdk-11-jdk-headless pkg-config wget zip
 
-Get cross-toolchain for Raspbian Stretch ARMv6 hard-float:
+Get cross-toolchain for Raspberry Pi OS Buster ARMv6 hard-float:
 
-    git clone https://github.com/wilton-iot/arm-rpi-4.9.3-linux-gnueabihf.git
+    wget https://github.com/Pro/raspi-toolchain/releases/download/v1.0.1/raspi-toolchain.tar.gz
+    tar xfz raspi-toolchain.tar.gz --strip-components=1 -C /opt
 
-Get and setup [Java 8](https://github.com/ojdkbuild/contrib_jdk8u-ci/releases):
+Get sysroot and setup `pkg-config`:
 
-    export JAVA_HOME=path/to/jdk
-
-Build:
-
-    cd wilton
-    mkdir build
-    cd build
-    cmake .. -DRASPBIAN_TOOLCHAIN_DIR=path/to/arm-rpi-4.9.3-linux-gnueabihf -DSTATICLIB_TOOLCHAIN=linux_armhf_gcc -DWILTON_BUILD_FLAVOUR=raspbian_stretch
-    make dist
-
-
-Compile natively on RaspberryPi
--------------------------------
-
-On RaspberryPi running Raspbian Stretch:
-
-Install dependencies:
-
-    sudo apt-get update
-    sudo apt-get install build-essential cmake pkg-config zip openjdk-8-jdk-headless zlib1g-dev libjansson-dev liblog4cplus-dev libssl-dev libcurl4-openssl-dev libasio-dev libpopt-dev libsqlite3-dev libpq-dev libsoci-dev libpng-dev libusb-1.0-0-dev libudev-dev libglib2.0-dev libjavascriptcoregtk-4.0-dev libgtk-3-dev libwebkit2gtk-4.0-dev libssh2-1-dev
+    git clone https://github.com/wiltonruntime/crosspi-buster-sysroot.git /opt/cross-pi-gcc-sysroot
+    ln -s /opt/cross-pi-gcc-sysroot/usr/bin/arm-linux-gnueabihf-pkg-config /opt/cross-pi-gcc/bin/arm-linux-gnueabihf-pkg-config
 
 Setup Java:
 
@@ -50,5 +32,12 @@ Build:
     cd wilton
     mkdir build
     cd build
-    cmake .. -DSTATICLIB_TOOLCHAIN=linux_armhf_gcc -DWILTON_BUILD_FLAVOUR=stretch
+    cmake .. -DSTATICLIB_TOOLCHAIN=linux_armhf_gcc -DWILTON_BUILD_FLAVOUR=crosspi
     make dist
+    file ./wilton_<version>/bin/wilton
+    >./wilton_<version>/bin/wilton: ELF 32-bit LSB executable, ARM, EABI5 version 1 (SYSV)
+
+Compile natively on RaspberryPi
+-------------------------------
+
+On Raspberry Pi OS Buster use the build steps for [Debian Buster](https://github.com/wiltonruntime/wilton/wiki/BuildDebian#debian-10-buster).
