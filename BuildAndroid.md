@@ -1,3 +1,5 @@
+**TODO: outdated, needs refresh**
+
 On Linux `x86_64`:
 
 Get and setup [Java 8](https://github.com/ojdkbuild/contrib_jdk8u-ci/releases):
