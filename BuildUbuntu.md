@@ -44,8 +44,3 @@ Build:
     cmake .. -DWILTON_BUILD_FLAVOUR=ubuntu
     make dist
     ./wilton_<version>/bin/wilton -v
-
-Ubuntu 14.04 Trusty Tahr
-------------------------
-
-Use build steps from the recipe for [Debian Wheezy](https://github.com/wiltonruntime/wilton/wiki/BuildDebian#debian-7-wheezy-x86_64).
