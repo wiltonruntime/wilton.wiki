@@ -1,8 +1,8 @@
-On Fedora 27+:
+On Fedora 32+:
 
 Install dependencies:
 
-    sudo dnf install gcc-c++ make cmake pkg-config zip java-1.8.0-openjdk-devel zlib-devel jansson-devel log4cplus-devel openssl-devel curl-devel asio-devel popt-devel sqlite-devel postgresql-devel soci-devel soci-sqlite3-devel soci-postgresql-devel libpng-devel libjpeg-turbo-devel libharu-devel systemd-devel webkitgtk4-jsc-devel glib2-devel gtk3-devel webkitgtk4-devel libssh2-devel libgit2-devel
+    sudo dnf install cmake gcc gcc-c++ git java-1.8.0-openjdk-devel make pkgconfig zip asio-devel glib2-devel gtk3-devel jansson-devel libgit2-devel libjpeg-turbo-devel libpng-devel log4cplus-devel openssl-devel popt-devel postgresql-devel soci-devel soci-postgresql-devel soci-sqlite3-devel sqlite-devel systemd-devel systemd-devel webkitgtk4-devel webkitgtk4-jsc-devel zlib-devel
 
 Setup Java:
 
@@ -15,3 +15,4 @@ Build:
     cd build
     cmake .. -DWILTON_BUILD_FLAVOUR=fedora
     make dist
+    ./wilton_<version>/bin/wilton -v
