@@ -1,8 +1,8 @@
 Outline
 -------
 
- - [Cross-compile on Linux x86_64](https://github.com/wilton-iot/wilton/wiki/BuildRaspbian#cross-compile-on-linux-x86_64)
- - [Compile natively on RaspberryPi](https://github.com/wilton-iot/wilton/wiki/BuildRaspbian#compile-natively-on-raspberrypi)
+ - [Cross-compile on Linux x86_64](https://github.com/wiltonruntime/wilton/wiki/BuildRaspbian#cross-compile-on-linux-x86_64)
+ - [Compile natively on RaspberryPi](https://github.com/wiltonruntime/wilton/wiki/BuildRaspbian#compile-natively-on-raspberrypi)
 
 Cross-compile on Linux x86_64
 -----------------------------
