@@ -27,6 +27,7 @@ Build:
     cd build
     cmake .. -DWILTON_BUILD_FLAVOUR=el7
     make dist
+    ./wilton_<version>/bin/wilton -v
 
 CentOS 8
 --------
@@ -55,3 +56,4 @@ Build:
     cd build
     cmake .. -DWILTON_BUILD_FLAVOUR=el8
     make dist
+    ./wilton_<version>/bin/wilton -v
