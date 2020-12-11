@@ -28,18 +28,18 @@ Add user for server management:
 
 Setup SSH access using key files, disable root access:
  
-   su - server
-   sudo ls
-   mkdir .ssh
-   cd .ssh/
-   vim authorized_keys
-   > paste keys
-   chmod 600 authorized_keys
-   chmod 700 .
-   sudo vim /etc/ssh/sshd_config
-   > PermitRootLogin no
-   > PasswordAuthentication no
-   sudo systemctl restart sshd
+    su - server
+    sudo ls
+    mkdir .ssh
+    cd .ssh/
+    vim authorized_keys
+    > paste keys
+    chmod 600 authorized_keys
+    chmod 700 .
+    sudo vim /etc/ssh/sshd_config
+    > PermitRootLogin no
+    > PasswordAuthentication no
+    sudo systemctl restart sshd
 
 Switch to CentOS Stream
 -----------------------
