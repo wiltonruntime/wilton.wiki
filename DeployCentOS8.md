@@ -1,7 +1,20 @@
 Outline
 -------
 
-Deploy a Wilton application a clean CentOS Stream 8 instance.
+Deploy a Wilton application a clean CentOS Stream 8 instance:
+
+ - [SSH Access](https://github.com/wiltonruntime/wilton/wiki/DeployCentOS8#ssh-access)
+ - [Switch to CentOS Stream](https://github.com/wiltonruntime/wilton/wiki/DeployCentOS8#switch-to-centos-stream)
+ - [SELinux Kernel Module](https://github.com/wiltonruntime/wilton/wiki/DeployCentOS8#selinux-kernel-module)
+ - [Cockpit Control Panel](https://github.com/wiltonruntime/wilton/wiki/DeployCentOS8#cockpit-control-panel)
+ - [PostgreSQL Database](https://github.com/wiltonruntime/wilton/wiki/DeployCentOS8#postgresql-database)
+ - [PgAdmin 4 Management UI](https://github.com/wiltonruntime/wilton/wiki/DeployCentOS8#pgadmin-4-management-ui)
+ - [Nginx Proxy Server](https://github.com/wiltonruntime/wilton/wiki/DeployCentOS8#nginx-proxy-server)
+ - [LetsEncrypt Certificates](https://github.com/wiltonruntime/wilton/wiki/DeployCentOS8#letsencrypt-certificates)
+ - [Firewall Setup](https://github.com/wiltonruntime/wilton/wiki/DeployCentOS8#firewall-setup)
+ - [Services Cleanup](https://github.com/wiltonruntime/wilton/wiki/DeployCentOS8#services-cleanup)
+ - [Wilton Runtime](https://github.com/wiltonruntime/wilton/wiki/DeployCentOS8#wilton-runtime)
+ - [Wilton Application](https://github.com/wiltonruntime/wilton/wiki/DeployCentOS8#wilton-application)
 
 SSH Access
 ----------
@@ -29,6 +42,8 @@ Setup SSH access using key files, disable root access:
 
 Switch to CentOS Stream
 -----------------------
+
+Change installed OS from CentOS 8 to [CentOS Stream](https://blog.centos.org/2020/12/future-is-centos-stream/):
 
     sudo yum update
     sudo yum install centos-release-stream
@@ -188,7 +203,7 @@ Make sure, that in Nginx configuration only CertBot managed `443` port `server` 
     sudo systemctl restart nginx
     sudo systemctl status nginx
 
-Firewall setup
+Firewall Setup
 --------------
 
 Setup [FirewallD](https://firewalld.org/) leaving only SSH, HTTP (redirectef to HTTPS by Nginx) and HTTPS open:
