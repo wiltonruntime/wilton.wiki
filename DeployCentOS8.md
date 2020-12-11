@@ -10,6 +10,7 @@ Deploy a Wilton application a clean CentOS Stream 8 instance:
  - [PostgreSQL Database](https://github.com/wiltonruntime/wilton/wiki/DeployCentOS8#postgresql-database)
  - [PgAdmin 4 Management UI](https://github.com/wiltonruntime/wilton/wiki/DeployCentOS8#pgadmin-4-management-ui)
  - [Nginx Proxy Server](https://github.com/wiltonruntime/wilton/wiki/DeployCentOS8#nginx-proxy-server)
+ - [Nginx HTTP Basic Auth](https://github.com/wiltonruntime/wilton/wiki/DeployCentOS8#nginx-http-basic-auth)
  - [LetsEncrypt Certificates](https://github.com/wiltonruntime/wilton/wiki/DeployCentOS8#letsencrypt-certificates)
  - [Firewall Setup](https://github.com/wiltonruntime/wilton/wiki/DeployCentOS8#firewall-setup)
  - [Services Cleanup](https://github.com/wiltonruntime/wilton/wiki/DeployCentOS8#services-cleanup)
@@ -186,6 +187,28 @@ Typical location configuration in `/etc/nginx/nginx.conf`:
         } 
     }
 
+Nginx HTTP Basic Auth
+---------------------
+
+Setup [HTTP Basic Authentcation](https://en.wikipedia.org/wiki/Basic_access_authentication) for the chosen `location`:
+
+Create password file:
+
+    sudo yum install httpd-tools
+    sudo htpasswd -c /etc/nginx/myapp.htpasswd myuser
+    
+Configure `location` entry and restart Nginx:
+
+    sudo vim /etc/nginx/nginx.conf
+    > location /myapp/ {
+    > auth_basic "My Applcation";
+    > auth_basic_user_file /etc/nginx/myapp.htpasswd;
+    > ...
+    > }
+
+    sudo systemctl restart nginx
+    sudo systemctl status nginx
+
 LetsEncrypt Certificates
 ------------------------
 
@@ -202,6 +225,11 @@ Make sure, that in Nginx configuration only CertBot managed `443` port `server` 
     sudo vim /etc/nginx/nginx.conf
     sudo systemctl restart nginx
     sudo systemctl status nginx
+
+Make sure, that port `443` is not used by Apache:
+
+   sudo vim /etc/httpd/conf.d/ssl.conf
+   > comment "Listen 443 https" line
 
 Firewall Setup
 --------------
