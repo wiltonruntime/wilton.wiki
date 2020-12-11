@@ -228,8 +228,8 @@ Make sure, that in Nginx configuration only CertBot managed `443` port `server` 
 
 Make sure, that port `443` is not used by Apache:
 
-   sudo vim /etc/httpd/conf.d/ssl.conf
-   > comment "Listen 443 https" line
+    sudo vim /etc/httpd/conf.d/ssl.conf
+    > comment "Listen 443 https" line
 
 Firewall Setup
 --------------
