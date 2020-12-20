@@ -238,8 +238,8 @@ Setup [FirewallD](https://firewalld.org/) leaving only SSH, HTTP (redirectef to 
 
     sudo firewall-cmd --zone=public --permanent --add-service=http
     sudo firewall-cmd --zone=public --permanent --add-service=https
-    sudo firewall-cmd --zone=public --remove-service dhcpv6-client
-    sudo firewall-cmd --zone=public --remove-service cockpit
+    sudo firewall-cmd --zone=public --permanent --remove-service dhcpv6-client
+    sudo firewall-cmd --zone=public --permanent --remove-service cockpit
     sudo firewall-cmd --reload
     sudo firewall-cmd --permanent --list-all
 
