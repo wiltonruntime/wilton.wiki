@@ -6,7 +6,7 @@ Install dependencies:
 
 Get Android tools and setup environment var:
 
-    git clone --recursive https://github.com/wilton-iot/android-tools-ci-repo.git andoid-tools
+    git clone --recursive https://github.com/wiltonruntime/android-tools-ci-repo.git andoid-tools
     export WILTON_ANDROID_TOOLS=path/to/android-tools
 
 Setup Java:
