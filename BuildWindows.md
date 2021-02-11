@@ -6,7 +6,7 @@ Install dependencies:
 
 Get additional build tools:
 
-    git clone https://github.com/wiltonruntime/windows_build_tools.git
+    git clone --recursive https://github.com/wiltonruntime/windows_build_tools.git
 
 Prepare environment:
 
